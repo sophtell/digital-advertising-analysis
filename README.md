@@ -9,7 +9,8 @@ The project combines Python, SQL, statistical analysis, and Tableau to translate
 ## Interactive Tableau Dashboard
 
 [View Interactive Dashboard](https://public.tableau.com/app/profile/sophia.tellez7992/viz/CampaignPerformanceHeatmap/DigitalAdvertisingPerformanceBudgetOptimization)
-<img width="2398" height="1998" alt="Digital Advertising Performance   Budget Optimization (1)" src="https://github.com/user-attachments/assets/babd52ff-78a1-4aae-a3af-d89f5fa1e29b" />
+<img width="2398" height="1998" alt="Digital Advertising Performance   Budget Optimization (2)" src="https://github.com/user-attachments/assets/f86452e0-e1fe-45fb-b2af-0bf37f6dfe3e" />
+
 
 
 The dashboard provides an interactive overview of advertising spending, revenue, conversions, platform efficiency, monthly performance trends, and campaign performance.
